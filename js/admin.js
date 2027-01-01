@@ -1,5 +1,6 @@
 // 2026-11-04 — Admin panel: auth, media upload (WebP compression + progress), edit/replace/delete, reorder, seed import, profile editor.
 // 2026-11-17 — Uses window.Data (plain-script data layer); experience/education/achievements fields; only MP4/WebM videos accepted.
+// 2027-01-02 — Packages and FAQ fields.
 const { getClient, mediaUrl, loadSeed, esc, CATEGORIES, SUPABASE_URL, SUPABASE_ANON_KEY, MEDIA_BUCKET } = window.Data;
 
 const $ = (id) => document.getElementById(id);
@@ -7,6 +8,7 @@ const MAX_UPLOAD = 50 * 1024 * 1024; // Supabase free plan per-file limit
 const LISTS = {
   stats: ["value", "suffix", "label"], programs: ["title", "desc"], testimonials: ["quote", "name", "role"],
   experience: ["role", "org", "period", "desc"], education: ["degree", "school", "year"],
+  packages: ["title", "price", "unit", "desc"], faqs: ["q", "a"],
 };
 const LINES = ["certifications", "venues", "achievements"];
 const sb = await getClient();

@@ -1,13 +1,16 @@
-// 2026-11-17 — Default site data (profile + media list). Loaded as a plain script so the site also opens without a server.
+// 2027-01-02 — Default site data (profile + media list). Loaded as a plain script so the site also opens without a server.
 window.SEED = {
- "_meta": "2026-11-17 — seed data: profile from the CV, photos/videos/certificates from the client's files",
+ "_meta": "2027-01-02 — seed data: Mumbai update (client requirements), new photos/videos added first",
  "profile": {
   "name": "Shahnawaz Khan",
-  "title": "Swimming Head Coach",
+  "headline": "Swim Coach Shahnawaz",
+  "title": "Personal Swimming Coach · Andheri West, Mumbai",
   "tagline": "Safe, patient and technique-focused coaching for kids, adult beginners and competitive swimmers.",
-  "bio": "Shahnawaz Khan is a swimming coach with more than 13 years of experience across schools, clubs, fitness centres and academies — coaching swimmers from their very first lesson to competition level.\nHis coaching builds water confidence first, then clean technique in all four strokes, then stamina and speed. Sessions are planned around each swimmer's ability and goals, with a strong focus on pool discipline and safety.\nA former competitive swimmer himself, he won 16 podium places at AMU and Aligarh district championships, represented AMU at the U.P. State Aquatic Championship, and took part in the All India Inter-University competition in Kolkata (2010).",
+  "availability": "Morning & evening slots",
+  "price_note": "₹1,000 per slot",
+  "bio": "Shahnawaz Khan is a swimming coach with more than 13 years of experience across schools, clubs, fitness centres and academies — coaching swimmers from their very first lesson to competition level.\nHe currently coaches at Michael Phelps Swimming Academy, Andheri West, Mumbai, and offers personal swimming training in the area.\nHis coaching builds water confidence first, then clean technique in all four strokes, then stamina and speed. Sessions are planned around each swimmer's ability and goals, with a strong focus on pool discipline and safety.\nA former competitive swimmer himself, he won 16 podium places at AMU and Aligarh district championships, represented AMU at the U.P. State Aquatic Championship, and took part in the All India Inter-University competition in Kolkata (2010).",
   "hero_path": "assets/seed/kids-01.webp",
-  "about_path": "assets/seed/coaching-01.webp",
+  "about_path": "assets/seed/coaching-18.webp",
   "stats": [
    {
     "value": 13,
@@ -15,12 +18,12 @@ window.SEED = {
     "label": "Years Coaching"
    },
    {
-    "value": 100,
+    "value": 10000,
     "suffix": "+",
     "label": "Swimmers Coached"
    },
    {
-    "value": 4,
+    "value": 6,
     "suffix": "",
     "label": "Clubs, Schools & Academies"
    },
@@ -61,28 +64,82 @@ window.SEED = {
     "desc": "Batch coaching, swim meets and water-safety workshops for institutions."
    }
   ],
+  "packages": [
+   {
+    "title": "Trial Session",
+    "price": "Ask on WhatsApp",
+    "unit": "",
+    "desc": "Meet the coach, get your current level checked and plan your next steps."
+   },
+   {
+    "title": "Personal Training",
+    "price": "₹1,000",
+    "unit": "per slot",
+    "desc": "Individual coaching planned around your ability and goals, in a morning or evening slot."
+   },
+   {
+    "title": "Multi-Slot Package",
+    "price": "Custom plan",
+    "unit": "",
+    "desc": "Regular individual slots for steady progress. Share your goal and preferred days to get a package quote."
+   }
+  ],
   "venues": [
+   "Michael Phelps Swimming Academy, Andheri West, Mumbai",
+   "G.D. Goenka School, Vasant Kunj, New Delhi",
+   "Excelsior American School, Sector 43, Gurugram",
    "Royal Blue Swimming Academy, Aligarh",
    "cult.fit, Gurgaon",
-   "Delhi Public School, Aligarh",
    "Aligarh Club",
    "Ambience Public School, Gurugram",
    "AMU Swimming Club"
   ],
   "testimonials": [],
+  "faqs": [
+   {
+    "q": "Where are the sessions held?",
+    "a": "Coach Shahnawaz is based in Andheri West, Mumbai. Send your location on WhatsApp to confirm the pool for your session."
+   },
+   {
+    "q": "How much does personal swimming training cost?",
+    "a": "Personal training is ₹1,000 per slot. For a package of several slots, ask for a quote on WhatsApp."
+   },
+   {
+    "q": "What timings are available?",
+    "a": "Both morning and evening slots are available. Message your preferred time to check what is open."
+   },
+   {
+    "q": "Who can join?",
+    "a": "Kids, adult beginners, fitness swimmers and competitive swimmers. Each session is planned around the swimmer's level."
+   },
+   {
+    "q": "I am afraid of water. Can I still learn?",
+    "a": "Yes. Coaching starts with water confidence, then moves to clean technique, stamina and speed."
+   },
+   {
+    "q": "How do I book a trial session?",
+    "a": "Tap “Book a Trial Session” and send the WhatsApp message with the swimmer's age, level and preferred timing."
+   }
+  ],
   "contact": {
    "phone": "+91 63972 51532",
    "whatsapp": "916397251532",
-   "email": "shahnawazkhan5941@gmail.com",
+   "email": "shahnawazcoach45@gmail.com",
    "instagram": "",
-   "location": "Aligarh, Uttar Pradesh",
-   "map_embed": ""
+   "location": "Andheri West, Mumbai",
+   "map_embed": "https://www.google.com/maps?q=Andheri%20West%2C%20Mumbai&z=14&output=embed"
   },
   "experience": [
    {
     "role": "Swimming Coach",
+    "org": "Michael Phelps Swimming Academy, Andheri West, Mumbai",
+    "period": "Current",
+    "desc": ""
+   },
+   {
+    "role": "Swimming Coach",
     "org": "Royal Blue Swimming Academy, Aligarh",
-    "period": "Aug 2025 – Present",
+    "period": "Joined Aug 2025",
     "desc": "Coaching swimmers of all levels on foundations, technique and water confidence, with planned sessions for each swimmer's progress."
    },
    {
@@ -93,9 +150,15 @@ window.SEED = {
    },
    {
     "role": "Swimming Coach",
-    "org": "Delhi Public School, Aligarh",
-    "period": "2017 – 2020",
-    "desc": "Trained school teams for inter-school and CBSE zonal competitions, ran summer camps and worked with the PE department."
+    "org": "G.D. Goenka School, Vasant Kunj, New Delhi",
+    "period": "",
+    "desc": ""
+   },
+   {
+    "role": "Swimming Coach",
+    "org": "Excelsior American School, Sector 43, Gurugram",
+    "period": "",
+    "desc": ""
    },
    {
     "role": "Swimming Coach",
@@ -132,6 +195,160 @@ window.SEED = {
  },
  "media": [
   {
+   "file_path": "assets/seed/coaching-18.webp",
+   "thumb_path": "assets/seed/coaching-18-thumb.webp",
+   "type": "photo",
+   "category": "coaching",
+   "caption": "Coach Shahnawaz at the rooftop pool",
+   "is_featured": true,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 0
+  },
+  {
+   "file_path": "assets/seed/kids-05.webp",
+   "thumb_path": "assets/seed/kids-05-thumb.webp",
+   "type": "photo",
+   "category": "kids",
+   "caption": "Level Up certificate moment with a young swimmer",
+   "is_featured": true,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 1
+  },
+  {
+   "file_path": "assets/seed/coaching-19.webp",
+   "thumb_path": "assets/seed/coaching-19-thumb.webp",
+   "type": "photo",
+   "category": "coaching",
+   "caption": "On deck at the Stellar World School pool",
+   "is_featured": true,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 2
+  },
+  {
+   "file_path": "assets/seed/venue-13.webp",
+   "thumb_path": "assets/seed/venue-13-thumb.webp",
+   "type": "photo",
+   "category": "venues",
+   "caption": "Lane ropes set at the rooftop pool",
+   "is_featured": true,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 3
+  },
+  {
+   "file_path": "assets/seed/venue-14.webp",
+   "thumb_path": "assets/seed/venue-14-thumb.webp",
+   "type": "photo",
+   "category": "venues",
+   "caption": "At Stellar World School",
+   "is_featured": true,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 4
+  },
+  {
+   "file_path": "assets/seed/venue-16.webp",
+   "thumb_path": "assets/seed/venue-16-thumb.webp",
+   "type": "photo",
+   "category": "venues",
+   "caption": "Poolside deck on a clear day",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 5
+  },
+  {
+   "file_path": "assets/seed/coaching-17.webp",
+   "thumb_path": "assets/seed/coaching-17-thumb.webp",
+   "type": "photo",
+   "category": "coaching",
+   "caption": "Ready in the water for the next session",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 6
+  },
+  {
+   "file_path": "assets/seed/coaching-20.webp",
+   "thumb_path": "assets/seed/coaching-20-thumb.webp",
+   "type": "photo",
+   "category": "coaching",
+   "caption": "Poolside at Stellar World School",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 7
+  },
+  {
+   "file_path": "assets/seed/event-13.webp",
+   "thumb_path": "assets/seed/event-13-thumb.webp",
+   "type": "photo",
+   "category": "events",
+   "caption": "At the podium, Stellar World School",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 8
+  },
+  {
+   "file_path": "assets/seed/venue-17.webp",
+   "thumb_path": "assets/seed/venue-17-thumb.webp",
+   "type": "photo",
+   "category": "venues",
+   "caption": "Rooftop pool lit up for the evening",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 9
+  },
+  {
+   "file_path": "assets/seed/venue-15.webp",
+   "thumb_path": "assets/seed/venue-15-thumb.webp",
+   "type": "photo",
+   "category": "venues",
+   "caption": "Rooftop pool at sunset",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 10
+  },
+  {
+   "file_path": "assets/seed/bts-30.webp",
+   "thumb_path": "assets/seed/bts-30-thumb.webp",
+   "type": "photo",
+   "category": "bts",
+   "caption": "Walking in for the day's sessions",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 11
+  },
+  {
+   "file_path": "assets/seed/bts-31.webp",
+   "thumb_path": "assets/seed/bts-31-thumb.webp",
+   "type": "photo",
+   "category": "bts",
+   "caption": "A quiet moment by the pool",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 12
+  },
+  {
+   "file_path": "assets/seed/bts-32.webp",
+   "thumb_path": "assets/seed/bts-32-thumb.webp",
+   "type": "photo",
+   "category": "bts",
+   "caption": "Evening by the pool",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 13
+  },
+  {
    "file_path": "assets/seed/kids-01.webp",
    "thumb_path": "assets/seed/kids-01-thumb.webp",
    "type": "photo",
@@ -140,7 +357,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 0
+   "sort_order": 14
   },
   {
    "file_path": "assets/seed/coaching-01.webp",
@@ -151,7 +368,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 1
+   "sort_order": 15
   },
   {
    "file_path": "assets/seed/coaching-02.webp",
@@ -162,7 +379,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 2
+   "sort_order": 16
   },
   {
    "file_path": "assets/seed/coaching-03.webp",
@@ -173,7 +390,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 3
+   "sort_order": 17
   },
   {
    "file_path": "assets/seed/coaching-04.webp",
@@ -184,7 +401,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 4
+   "sort_order": 18
   },
   {
    "file_path": "assets/seed/coaching-05.webp",
@@ -195,7 +412,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 5
+   "sort_order": 19
   },
   {
    "file_path": "assets/seed/coaching-06.webp",
@@ -206,7 +423,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 6
+   "sort_order": 20
   },
   {
    "file_path": "assets/seed/coaching-07.webp",
@@ -217,7 +434,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 7
+   "sort_order": 21
   },
   {
    "file_path": "assets/seed/coaching-08.webp",
@@ -228,7 +445,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 8
+   "sort_order": 22
   },
   {
    "file_path": "assets/seed/coaching-09.webp",
@@ -239,7 +456,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 9
+   "sort_order": 23
   },
   {
    "file_path": "assets/seed/coaching-10.webp",
@@ -250,7 +467,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 10
+   "sort_order": 24
   },
   {
    "file_path": "assets/seed/coaching-11.webp",
@@ -261,7 +478,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 11
+   "sort_order": 25
   },
   {
    "file_path": "assets/seed/kids-02.webp",
@@ -272,7 +489,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 12
+   "sort_order": 26
   },
   {
    "file_path": "assets/seed/kids-03.webp",
@@ -283,7 +500,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 13
+   "sort_order": 27
   },
   {
    "file_path": "assets/seed/kids-04.webp",
@@ -294,7 +511,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 14
+   "sort_order": 28
   },
   {
    "file_path": "assets/seed/event-01.webp",
@@ -305,7 +522,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 15
+   "sort_order": 29
   },
   {
    "file_path": "assets/seed/event-02.webp",
@@ -316,7 +533,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 16
+   "sort_order": 30
   },
   {
    "file_path": "assets/seed/event-03.webp",
@@ -327,7 +544,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 17
+   "sort_order": 31
   },
   {
    "file_path": "assets/seed/event-04.webp",
@@ -338,7 +555,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 18
+   "sort_order": 32
   },
   {
    "file_path": "assets/seed/event-05.webp",
@@ -349,7 +566,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 19
+   "sort_order": 33
   },
   {
    "file_path": "assets/seed/event-06.webp",
@@ -360,7 +577,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 20
+   "sort_order": 34
   },
   {
    "file_path": "assets/seed/event-07.webp",
@@ -371,7 +588,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 21
+   "sort_order": 35
   },
   {
    "file_path": "assets/seed/event-08.webp",
@@ -382,7 +599,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 22
+   "sort_order": 36
   },
   {
    "file_path": "assets/seed/event-09.webp",
@@ -393,7 +610,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 23
+   "sort_order": 37
   },
   {
    "file_path": "assets/seed/event-10.webp",
@@ -404,7 +621,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 24
+   "sort_order": 38
   },
   {
    "file_path": "assets/seed/event-11.webp",
@@ -415,7 +632,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 25
+   "sort_order": 39
   },
   {
    "file_path": "assets/seed/venue-01.webp",
@@ -426,7 +643,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 26
+   "sort_order": 40
   },
   {
    "file_path": "assets/seed/venue-02.webp",
@@ -437,7 +654,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 27
+   "sort_order": 41
   },
   {
    "file_path": "assets/seed/venue-03.webp",
@@ -448,7 +665,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 28
+   "sort_order": 42
   },
   {
    "file_path": "assets/seed/venue-04.webp",
@@ -459,7 +676,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 29
+   "sort_order": 43
   },
   {
    "file_path": "assets/seed/venue-05.webp",
@@ -470,7 +687,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 30
+   "sort_order": 44
   },
   {
    "file_path": "assets/seed/venue-06.webp",
@@ -481,7 +698,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 31
+   "sort_order": 45
   },
   {
    "file_path": "assets/seed/venue-07.webp",
@@ -492,7 +709,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 32
+   "sort_order": 46
   },
   {
    "file_path": "assets/seed/venue-08.webp",
@@ -503,7 +720,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 33
+   "sort_order": 47
   },
   {
    "file_path": "assets/seed/venue-09.webp",
@@ -514,7 +731,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 34
+   "sort_order": 48
   },
   {
    "file_path": "assets/seed/venue-10.webp",
@@ -525,7 +742,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 35
+   "sort_order": 49
   },
   {
    "file_path": "assets/seed/bts-01.webp",
@@ -536,7 +753,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 36
+   "sort_order": 50
   },
   {
    "file_path": "assets/seed/bts-02.webp",
@@ -547,7 +764,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 37
+   "sort_order": 51
   },
   {
    "file_path": "assets/seed/bts-03.webp",
@@ -558,7 +775,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 38
+   "sort_order": 52
   },
   {
    "file_path": "assets/seed/bts-04.webp",
@@ -569,7 +786,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 39
+   "sort_order": 53
   },
   {
    "file_path": "assets/seed/bts-05.webp",
@@ -580,7 +797,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 40
+   "sort_order": 54
   },
   {
    "file_path": "assets/seed/bts-06.webp",
@@ -591,7 +808,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 41
+   "sort_order": 55
   },
   {
    "file_path": "assets/seed/bts-07.webp",
@@ -602,7 +819,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 42
+   "sort_order": 56
   },
   {
    "file_path": "assets/seed/bts-08.webp",
@@ -613,7 +830,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 43
+   "sort_order": 57
   },
   {
    "file_path": "assets/seed/bts-09.webp",
@@ -624,7 +841,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 44
+   "sort_order": 58
   },
   {
    "file_path": "assets/seed/bts-10.webp",
@@ -635,7 +852,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 45
+   "sort_order": 59
   },
   {
    "file_path": "assets/seed/bts-11.webp",
@@ -646,7 +863,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 46
+   "sort_order": 60
   },
   {
    "file_path": "assets/seed/bts-12.webp",
@@ -657,7 +874,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 47
+   "sort_order": 61
   },
   {
    "file_path": "assets/seed/bts-13.webp",
@@ -668,7 +885,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 48
+   "sort_order": 62
   },
   {
    "file_path": "assets/seed/bts-14.webp",
@@ -679,7 +896,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 49
+   "sort_order": 63
   },
   {
    "file_path": "assets/seed/bts-15.webp",
@@ -690,7 +907,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 50
+   "sort_order": 64
   },
   {
    "file_path": "assets/seed/bts-16.webp",
@@ -701,7 +918,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 51
+   "sort_order": 65
   },
   {
    "file_path": "assets/seed/bts-17.webp",
@@ -712,7 +929,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 52
+   "sort_order": 66
   },
   {
    "file_path": "assets/seed/bts-18.webp",
@@ -723,7 +940,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 53
+   "sort_order": 67
   },
   {
    "file_path": "assets/seed/bts-19.webp",
@@ -734,7 +951,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 54
+   "sort_order": 68
   },
   {
    "file_path": "assets/seed/bts-20.webp",
@@ -745,7 +962,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 55
+   "sort_order": 69
   },
   {
    "file_path": "assets/seed/bts-21.webp",
@@ -756,7 +973,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 56
+   "sort_order": 70
   },
   {
    "file_path": "assets/seed/bts-22.webp",
@@ -767,7 +984,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 57
+   "sort_order": 71
   },
   {
    "file_path": "assets/seed/bts-23.webp",
@@ -778,7 +995,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 58
+   "sort_order": 72
   },
   {
    "file_path": "assets/seed/bts-24.webp",
@@ -789,7 +1006,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 59
+   "sort_order": 73
   },
   {
    "file_path": "assets/seed/coaching-12.webp",
@@ -800,7 +1017,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 60
+   "sort_order": 74
   },
   {
    "file_path": "assets/seed/coaching-13.webp",
@@ -811,7 +1028,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 61
+   "sort_order": 75
   },
   {
    "file_path": "assets/seed/coaching-14.webp",
@@ -822,7 +1039,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 62
+   "sort_order": 76
   },
   {
    "file_path": "assets/seed/coaching-15.webp",
@@ -833,7 +1050,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 63
+   "sort_order": 77
   },
   {
    "file_path": "assets/seed/coaching-16.webp",
@@ -844,7 +1061,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 64
+   "sort_order": 78
   },
   {
    "file_path": "assets/seed/bts-25.webp",
@@ -855,7 +1072,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 65
+   "sort_order": 79
   },
   {
    "file_path": "assets/seed/bts-26.webp",
@@ -866,7 +1083,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 66
+   "sort_order": 80
   },
   {
    "file_path": "assets/seed/bts-27.webp",
@@ -877,7 +1094,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 67
+   "sort_order": 81
   },
   {
    "file_path": "assets/seed/bts-28.webp",
@@ -888,7 +1105,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 68
+   "sort_order": 82
   },
   {
    "file_path": "assets/seed/bts-29.webp",
@@ -899,7 +1116,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 69
+   "sort_order": 83
   },
   {
    "file_path": "assets/seed/event-12.webp",
@@ -910,7 +1127,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 70
+   "sort_order": 84
   },
   {
    "file_path": "assets/seed/venue-11.webp",
@@ -921,7 +1138,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 71
+   "sort_order": 85
   },
   {
    "file_path": "assets/seed/venue-12.webp",
@@ -932,7 +1149,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 72
+   "sort_order": 86
   },
   {
    "file_path": "assets/seed/award-01.webp",
@@ -943,7 +1160,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 73
+   "sort_order": 87
   },
   {
    "file_path": "assets/seed/award-02.webp",
@@ -954,7 +1171,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 74
+   "sort_order": 88
   },
   {
    "file_path": "assets/seed/award-03.webp",
@@ -965,7 +1182,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 75
+   "sort_order": 89
   },
   {
    "file_path": "assets/seed/award-04.webp",
@@ -976,7 +1193,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 76
+   "sort_order": 90
   },
   {
    "file_path": "assets/seed/award-05.webp",
@@ -987,7 +1204,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 77
+   "sort_order": 91
   },
   {
    "file_path": "assets/seed/award-06.webp",
@@ -998,7 +1215,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 78
+   "sort_order": 92
   },
   {
    "file_path": "assets/seed/award-07.webp",
@@ -1009,7 +1226,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 79
+   "sort_order": 93
   },
   {
    "file_path": "assets/seed/cert-01.webp",
@@ -1020,7 +1237,7 @@ window.SEED = {
    "is_featured": true,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 80
+   "sort_order": 94
   },
   {
    "file_path": "assets/seed/cert-02.webp",
@@ -1031,7 +1248,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 81
+   "sort_order": 95
   },
   {
    "file_path": "assets/seed/cert-03.webp",
@@ -1042,7 +1259,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 82
+   "sort_order": 96
   },
   {
    "file_path": "assets/seed/cert-04.webp",
@@ -1053,7 +1270,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 83
+   "sort_order": 97
   },
   {
    "file_path": "assets/seed/cert-05.webp",
@@ -1064,7 +1281,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 84
+   "sort_order": 98
   },
   {
    "file_path": "assets/seed/cert-06.webp",
@@ -1075,7 +1292,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 85
+   "sort_order": 99
   },
   {
    "file_path": "assets/seed/cert-07.webp",
@@ -1086,7 +1303,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 86
+   "sort_order": 100
   },
   {
    "file_path": "assets/seed/cert-08.webp",
@@ -1097,7 +1314,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 87
+   "sort_order": 101
   },
   {
    "file_path": "assets/seed/cert-09.webp",
@@ -1108,7 +1325,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 88
+   "sort_order": 102
   },
   {
    "file_path": "assets/seed/cert-10.webp",
@@ -1119,7 +1336,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 89
+   "sort_order": 103
   },
   {
    "file_path": "assets/seed/cert-11.webp",
@@ -1130,7 +1347,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 90
+   "sort_order": 104
   },
   {
    "file_path": "assets/seed/cert-12.webp",
@@ -1141,7 +1358,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 91
+   "sort_order": 105
   },
   {
    "file_path": "assets/seed/cert-13.webp",
@@ -1152,7 +1369,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 92
+   "sort_order": 106
   },
   {
    "file_path": "assets/seed/cert-14.webp",
@@ -1163,7 +1380,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 93
+   "sort_order": 107
   },
   {
    "file_path": "assets/seed/cert-15.webp",
@@ -1174,7 +1391,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 94
+   "sort_order": 108
   },
   {
    "file_path": "assets/seed/cert-16.webp",
@@ -1185,7 +1402,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 95
+   "sort_order": 109
   },
   {
    "file_path": "assets/seed/cert-17.webp",
@@ -1196,7 +1413,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 96
+   "sort_order": 110
   },
   {
    "file_path": "assets/seed/cert-18.webp",
@@ -1207,7 +1424,40 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 97
+   "sort_order": 111
+  },
+  {
+   "file_path": "assets/seed/video-08.mp4",
+   "thumb_path": "assets/seed/video-08-thumb.webp",
+   "type": "video",
+   "category": "coaching",
+   "caption": "Underwater breath control at the pool floor",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 112
+  },
+  {
+   "file_path": "assets/seed/video-07.mp4",
+   "thumb_path": "assets/seed/video-07-thumb.webp",
+   "type": "video",
+   "category": "coaching",
+   "caption": "Sitting calm underwater — breath-hold practice",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 113
+  },
+  {
+   "file_path": "assets/seed/video-09.mp4",
+   "thumb_path": "assets/seed/video-09-thumb.webp",
+   "type": "video",
+   "category": "coaching",
+   "caption": "Flip turn practice at the wall",
+   "is_featured": false,
+   "is_celebrity": false,
+   "celebrity_name": "",
+   "sort_order": 114
   },
   {
    "file_path": "assets/seed/video-01.mp4",
@@ -1218,7 +1468,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 98
+   "sort_order": 115
   },
   {
    "file_path": "assets/seed/video-02.mp4",
@@ -1229,7 +1479,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 99
+   "sort_order": 116
   },
   {
    "file_path": "assets/seed/video-03.mp4",
@@ -1240,7 +1490,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 100
+   "sort_order": 117
   },
   {
    "file_path": "assets/seed/video-04.mp4",
@@ -1251,7 +1501,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 101
+   "sort_order": 118
   },
   {
    "file_path": "assets/seed/video-05.mp4",
@@ -1262,7 +1512,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 102
+   "sort_order": 119
   },
   {
    "file_path": "assets/seed/video-06.mp4",
@@ -1273,7 +1523,7 @@ window.SEED = {
    "is_featured": false,
    "is_celebrity": false,
    "celebrity_name": "",
-   "sort_order": 103
+   "sort_order": 120
   }
  ]
 };

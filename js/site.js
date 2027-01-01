@@ -1,5 +1,6 @@
 // 2026-11-04 — Public site: renders profile + media, nav, counters, scroll reveal, videos, celebrity section, WhatsApp enquiry.
 // 2026-11-17 — Plain script (works on double-click / file://), inline video players with error fallback, new Experience, Achievements & Education sections; certificates kept out of the main gallery.
+// 2027-01-02 — Mumbai update: headline, packages, FAQ, service-area map, trial booking, feedback prompt, richer structured data.
 (async () => {
 const { loadSiteData, mediaUrl, esc } = window.Data;
 const { initGallery, openLightbox } = window.Gallery;
@@ -13,7 +14,10 @@ const hideIfEmpty = (id, list) => { $(id).hidden = !(list && list.length); };
 
 // Text bindings
 document.querySelectorAll("[data-bind]").forEach((el) => { el.textContent = p[el.dataset.bind] ?? ""; });
-document.title = `${p.name} — ${p.title}`;
+// Headline: last word goes on its own line
+const words = (p.headline || p.name).trim().split(/\s+/);
+const lastWord = words.pop();
+$("hero-title").innerHTML = `${words.length ? `<span>${esc(words.join(" "))}</span> ` : ""}<span>${esc(lastWord)}</span>`;
 $("year").textContent = new Date().getFullYear();
 if (p.hero_path) $("hero-img").src = mediaUrl(p.hero_path);
 if (p.about_path) $("about-img").src = mediaUrl(p.about_path);
@@ -27,8 +31,8 @@ $("stats").innerHTML = (p.stats || []).map((s) => `
 
 // Experience + education
 $("timeline").innerHTML = (p.experience || []).map((x) => `
-  <article class="job reveal"><div class="job-period">${esc(x.period)}</div>
-  <h3>${esc(x.role)}</h3><p class="job-org">${esc(x.org)}</p><p>${esc(x.desc)}</p></article>`).join("");
+  <article class="job reveal">${x.period ? `<div class="job-period">${esc(x.period)}</div>` : ""}
+  <h3>${esc(x.role)}</h3><p class="job-org">${esc(x.org)}</p>${x.desc ? `<p>${esc(x.desc)}</p>` : ""}</article>`).join("");
 hideIfEmpty("experience", p.experience);
 $("edu-list").innerHTML = (p.education || []).map((x) => `
   <li><strong>${esc(x.degree)}</strong><span>${esc(x.school)}${x.year ? ` · ${esc(x.year)}` : ""}</span></li>`).join("");
@@ -37,14 +41,30 @@ $("edu-block").hidden = !(p.education || []).length;
 $("program-list").innerHTML = (p.programs || []).map((x, i) => `
   <article class="program reveal"><div class="program-num">${String(i + 1).padStart(2, "0")}</div>
   <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p></article>`).join("");
-$("program-select").innerHTML = (p.programs || []).map((x) => `<option>${esc(x.title)}</option>`).join("");
+$("program-select").innerHTML = [...(p.packages || []), ...(p.programs || [])].map((x) => `<option>${esc(x.title)}</option>`).join("");
+
+$("package-list").innerHTML = (p.packages || []).map((x) => `
+  <article class="package reveal"><h3>${esc(x.title)}</h3>
+  <p class="package-price">${esc(x.price)}${x.unit ? ` <small>${esc(x.unit)}</small>` : ""}</p>
+  <p>${esc(x.desc)}</p>
+  <a class="btn" data-wa="${esc(x.title)}" href="#contact" aria-label="Book on WhatsApp: ${esc(x.title)}">Book on WhatsApp</a></article>`).join("");
+hideIfEmpty("packages", p.packages);
+
+$("faq-list").innerHTML = (p.faqs || []).map((x) => `
+  <details class="faq"><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join("");
+hideIfEmpty("faq", p.faqs);
 
 $("venue-list").innerHTML = (p.venues || []).map((v) => `<li class="reveal">${esc(v)}</li>`).join("");
 
 $("quote-list").innerHTML = (p.testimonials || []).map((q) => `
   <figure class="quote reveal"><blockquote>${esc(q.quote)}</blockquote>
   <figcaption><strong>${esc(q.name)}</strong><span>${esc(q.role)}</span></figcaption></figure>`).join("");
-hideIfEmpty("testimonials", p.testimonials);
+// Until real reviews are added (admin → Testimonials), invite swimmers to send one.
+if (!(p.testimonials || []).length) {
+  $("quote-list").className = "center";
+  $("quote-list").innerHTML = `<p class="quote-invite">Trained with Coach Shahnawaz? Send your feedback on WhatsApp and it can be featured here.</p>
+    <a class="btn" data-wa="feedback" href="#contact">Share your feedback</a>`;
+}
 
 // Achievements: text list + awards and certificate scans (click to zoom)
 const proofs = [...photos.filter((m) => m.category === "awards"), ...photos.filter((m) => m.category === "certificates")];
@@ -72,8 +92,13 @@ $("achievements").hidden = !proofs.length && !(p.achievements || []).length;
 // Contact + WhatsApp
 const waBase = `https://wa.me/${String(c.whatsapp || "").replace(/\D/g, "")}`;
 const waLink = (text) => `${waBase}?text=${encodeURIComponent(text)}`;
+const WA_TEXT = {
+  trial: "I'd like to book a trial session.",
+  feedback: "I'd like to share my feedback about your coaching:",
+};
 document.querySelectorAll("[data-wa]").forEach((a) => {
-  a.href = waLink(`Hi Coach ${p.name}, I'd like to book a swimming session.`);
+  const kind = a.dataset.wa;
+  a.href = waLink(`Hi Coach ${p.name}, ${WA_TEXT[kind] || (kind ? `I'm interested in: ${kind}.` : "I'd like to book a swimming session.")}`);
   a.target = "_blank";
   a.rel = "noopener";
 });
@@ -87,14 +112,20 @@ const items = [
 $("contact-list").innerHTML = items.map(([ico, href, label]) => href
   ? `<li><a href="${esc(href)}" ${/^https?:/.test(href) ? 'target="_blank" rel="noopener"' : ""}><span class="ico" aria-hidden="true">${ico}</span>${esc(label)}</a></li>`
   : `<li><span><span class="ico" aria-hidden="true">${ico}</span>${esc(label)}</span></li>`).join("");
-$("map").innerHTML = /^https:\/\/www\.google\.com\/maps\/embed/.test(c.map_embed || "")
+document.querySelectorAll("[data-loc]").forEach((el) => { el.textContent = c.location || ""; });
+$("map-link").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.location || "")}`;
+const job = (p.experience || []).find((x) => /current|present/i.test(x.period));
+$("area-facts").innerHTML = [["Based in", c.location], ["Currently coaching at", job?.org], ["Availability", p.availability]]
+  .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("");
+$("area").hidden = !c.location;
+$("map").innerHTML = /^https:\/\/www\.google\.com\/maps(\/embed|\?.*output=embed)/.test(c.map_embed || "")
   ? `<iframe src="${esc(c.map_embed)}" title="Location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
   : `<p>${esc(c.location || "")}</p>`;
 
 $("enquiry").onsubmit = (e) => {
   e.preventDefault();
   const f = Object.fromEntries(new FormData(e.target));
-  const text = `Hi Coach ${p.name}, I'm ${f.name}${f.phone ? ` (${f.phone})` : ""}. I'm interested in: ${f.program}.${f.message ? `\n${f.message}` : ""}`;
+  const text = `Hi Coach ${p.name}, I'm ${f.name}${f.phone ? ` (${f.phone})` : ""}. I'm interested in: ${f.program}. Preferred time: ${f.time}.${f.message ? `\n${f.message}` : ""}`;
   window.open(waLink(text), "_blank", "noopener");
 };
 
@@ -172,8 +203,9 @@ ld.type = "application/ld+json";
 ld.textContent = JSON.stringify({
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Person", name: p.name, jobTitle: p.title, image: mediaUrl(p.hero_path), sameAs: c.instagram ? [c.instagram] : [] },
-    { "@type": "LocalBusiness", name: `Coach ${p.name} — Swimming Lessons`, description: p.tagline, telephone: c.phone, email: c.email, areaServed: c.location, image: mediaUrl(p.hero_path), url: location.origin },
+    { "@type": "Person", name: p.name, jobTitle: "Swimming Coach", ...(job && { worksFor: { "@type": "Organization", name: job.org } }), image: mediaUrl(p.hero_path), sameAs: c.instagram ? [c.instagram] : [] },
+    { "@type": "LocalBusiness", name: `Coach ${p.name} — Swimming Lessons`, description: p.tagline, telephone: c.phone, email: c.email, areaServed: c.location, priceRange: p.price_note, image: mediaUrl(p.hero_path), url: location.origin },
+    ...((p.faqs || []).length ? [{ "@type": "FAQPage", mainEntity: p.faqs.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) }] : []),
   ],
 });
 document.head.append(ld);

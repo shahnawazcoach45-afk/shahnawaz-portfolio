@@ -1,5 +1,6 @@
 <!-- 2026-11-04 — Setup, deploy and update guide for the swimming coach portfolio. -->
 <!-- 2026-11-17 — Site opens by double-click now, real CV details, new photos/certificates/video, MP4-only video uploads. -->
+<!-- 2027-01-02 — Mumbai update: packages, FAQ, service-area map, trial booking, new media. -->
 # Coach Shahnawaz Khan — Swimming Coach Portfolio
 
 Plain HTML + CSS + JavaScript website with an admin panel. Photos, videos and all text are managed from `/admin` and stored in **Supabase** (free plan). No build step, no framework.
@@ -20,7 +21,8 @@ js/data.js            data layer + seed fallback
 js/site.js            renders all website sections
 js/gallery.js         gallery tabs, lightbox
 js/admin.js           admin panel logic
-assets/seed/          photos, 18 certificate scans, 6 videos (WebP / MP4 H.264) + thumbnails
+assets/seed/          photos, 18 certificate scans, 9 videos (WebP / MP4 H.264) + thumbnails
+assets/logo.png       logo (navigation + browser tab icon)
 assets/og.jpg         social share image
 data/seed.js          default text + photo list with categories and captions
 supabase/schema.sql   database, storage bucket and security rules

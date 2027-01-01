@@ -1,19 +1,22 @@
 <!-- 2026-11-04 — Public portfolio page (single page). Content is rendered by js/site.js. -->
 <!-- 2026-11-17 — Plain scripts (opens by double-click), real CV details, Experience/Achievements sections, inline videos. -->
+<!-- 2027-01-02 — Mumbai update: new heading, logo, packages, service-area map, FAQ, trial booking, local SEO. -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shahnawaz Khan — Swimming Head Coach</title>
-  <meta name="description" content="Swimming lessons for kids, adult beginners and competitive swimmers with Coach Shahnawaz Khan, 13+ years of experience in Aligarh and Gurgaon. Learn-to-swim, stroke correction, school and corporate programs.">
+  <title>Swim Coach Shahnawaz | Personal Swimming Coaching in Andheri West, Mumbai</title>
+  <meta name="description" content="Personal swimming training in Andheri West, Mumbai with Coach Shahnawaz Khan. 13+ years of experience, ₹1,000 per slot, morning and evening slots for kids, adults and competitive swimmers. Book a trial session.">
   <meta name="theme-color" content="#0A2540">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Shahnawaz Khan — Swimming Head Coach">
-  <meta property="og:description" content="Learn to swim with confidence — kids, adults and competitive swimmers.">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Swim Coach Shahnawaz | Personal Swimming Coaching in Andheri West, Mumbai">
+  <meta property="og:description" content="Individual coaching for kids, adults and competitive swimmers. ₹1,000 per slot, morning and evening.">
   <meta property="og:image" content="assets/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -29,16 +32,18 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="nav">
-    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">≈</span><span data-bind="name">Shahnawaz Khan</span></a>
+    <a class="brand" href="#home"><img class="brand-mark" src="assets/logo.png" alt="" width="42" height="42"><span data-bind="name">Shahnawaz Khan</span></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav id="nav-links" class="nav-links" aria-label="Main">
       <a href="#about">About</a>
+      <a href="#packages">Packages</a>
       <a href="#experience">Experience</a>
       <a href="#achievements">Achievements</a>
       <a href="#gallery">Gallery</a>
       <a href="#videos">Videos</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-      <a class="btn btn-sm" data-wa href="#contact">Book a Session</a>
+      <a class="btn btn-sm" data-wa="trial" href="#contact">Book a Trial Session</a>
     </nav>
   </header>
 
@@ -47,11 +52,12 @@
       <img class="hero-img" id="hero-img" src="assets/seed/kids-01.webp" alt="Coach Shahnawaz teaching a kids' swimming batch" fetchpriority="high">
       <div class="hero-shade"></div>
       <div class="hero-content container">
-        <p class="eyebrow" data-bind="title">Swimming Head Coach</p>
-        <h1 class="hero-title"><span>Coach</span> <span data-bind="name">Shahnawaz Khan</span></h1>
+        <p class="eyebrow" data-bind="title">Personal Swimming Coach · Andheri West, Mumbai</p>
+        <h1 class="hero-title" id="hero-title"><span>Swim Coach</span> <span>Shahnawaz</span></h1>
         <p class="hero-tagline" data-bind="tagline"></p>
+        <p class="hero-facts"><strong data-bind="price_note">₹1,000 per slot</strong><span data-bind="availability">Morning &amp; evening slots</span></p>
         <div class="hero-cta">
-          <a class="btn" data-wa href="#contact">Book a Session</a>
+          <a class="btn" data-wa="trial" href="#contact">Book a Trial Session</a>
           <a class="btn btn-ghost" href="#gallery">View Gallery</a>
         </div>
       </div>
@@ -74,6 +80,15 @@
           <h3 class="sub-title">Certifications</h3>
           <ul class="cert-list" id="certs"></ul>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="packages">
+      <div class="container">
+        <p class="eyebrow center">Personal swimming training</p>
+        <h2 class="section-title center">Individual Coaching Packages</h2>
+        <div class="packages" id="package-list"></div>
+        <p class="center packages-note"><span data-bind="availability">Morning &amp; evening slots</span> available in Andheri West, Mumbai</p>
       </div>
     </section>
 
@@ -141,11 +156,31 @@
       </div>
     </section>
 
-    <section class="section section-tint" id="testimonials" hidden>
+    <section class="section section-tint" id="testimonials">
       <div class="container">
         <p class="eyebrow center">Kind words</p>
         <h2 class="section-title center">What swimmers say</h2>
         <div class="quotes" id="quote-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="area">
+      <div class="container area">
+        <div class="reveal">
+          <p class="eyebrow">Service area</p>
+          <h2 class="section-title">Swimming coaching in <span class="accent" data-loc>Andheri West, Mumbai</span></h2>
+          <dl class="area-facts" id="area-facts"></dl>
+          <a class="btn" id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Andheri+West+Mumbai" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <div class="map reveal" id="map"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="faq">
+      <div class="container">
+        <p class="eyebrow center">Before you book</p>
+        <h2 class="section-title center">Frequently Asked Questions</h2>
+        <div class="faq-list" id="faq-list"></div>
       </div>
     </section>
 
@@ -155,7 +190,6 @@
           <p class="eyebrow">Get in touch</p>
           <h2 class="section-title">Book your first session</h2>
           <ul class="contact-list" id="contact-list"></ul>
-          <div class="map" id="map"></div>
         </div>
         <form class="card form reveal" id="enquiry">
           <h3>Send an enquiry on WhatsApp</h3>
@@ -164,7 +198,10 @@
           <label>Program
             <select name="program" id="program-select"></select>
           </label>
-          <label>Message<textarea name="message" rows="3" placeholder="Age of swimmer, preferred timing, location…"></textarea></label>
+          <label>Preferred time
+            <select name="time"><option>Morning</option><option>Evening</option><option>Either works</option></select>
+          </label>
+          <label>Message<textarea name="message" rows="3" placeholder="Age of swimmer, current level, location…"></textarea></label>
           <button class="btn" type="submit">Send on WhatsApp</button>
         </form>
       </div>
@@ -173,7 +210,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p><strong data-bind="name">Shahnawaz Khan</strong> · <span data-bind="title">Swimming Head Coach</span></p>
+      <p><strong data-bind="name">Shahnawaz Khan</strong> · <span data-bind="title">Personal Swimming Coach · Andheri West, Mumbai</span></p>
       <p>© <span id="year"></span> All rights reserved.</p>
     </div>
   </footer>
